@@ -1,0 +1,25 @@
+{
+  "cpu": {
+    "cases": 48,
+    "metrics": {
+      "balance": 4.440892e-16,
+      "laminar_rel": 2.384186e-07,
+      "refinement": 4.330651e-06
+    }
+  },
+  "cuda": {
+    "cases": 48,
+    "max_normalized": 3.330666381e-16,
+    "metrics": {
+      "balance": 4.685639e-16,
+      "laminar_rel": 2.384186e-07,
+      "refinement": 4.330651e-06
+    }
+  },
+  "module": "channel",
+  "source_sha256": {
+    "extensions/channel.cuh": "35bc958189d124fe7d13aac56bb1c553864269aa37dc1f66d3a14984093709e4",
+    "extensions/channel_test.cu": "d0c2b37ffff775a04113a60b135b89e4cb6d3f3b99db616883d87e65d336527c",
+    "src/batch.h": "3c2a2a75e98d23237989daf85b2d5b4042b841cea8f9dacd1c73c53ecd8fc9a4"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "cpu": {
+    "cases": 64,
+    "metrics": {
+      "hits": 54.0,
+      "split_error": 1.2843e-13,
+      "suspended": 10.0
+    }
+  },
+  "cuda": {
+    "cases": 64,
+    "max_normalized": 7.10674806e-15,
+    "metrics": {
+      "hits": 54.0,
+      "split_error": 1.2132e-13,
+      "suspended": 10.0
+    }
+  },
+  "module": "settling",
+  "source_sha256": {
+    "extensions/settling.cuh": "65412fa005951eea336e2858e823120be271411ccede7e25dfc9e7da768e42f6",
+    "extensions/settling_test.cu": "7e198d10b0d6bb9a430743b1b43812701575882c068205407a19a2a3ab1fbdfc",
+    "src/batch.h": "3c2a2a75e98d23237989daf85b2d5b4042b841cea8f9dacd1c73c53ecd8fc9a4"
+  }
+}
