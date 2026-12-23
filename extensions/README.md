@@ -4,6 +4,7 @@ The original nine checks in `src/` have a frozen numerical record. Each new exte
 
 | Module | Initial check | Follow-up |
 |---|---|---|
+| [rheology](rheology.cuh) | Fully developed pipe flow and homogeneous shear memory | [Gel and slurry measurements](../validation/pending/rheology.md) |
 | [moisture](moisture.cuh) | 3D vapor transport with wall condensation or ice deposition | [Wall data, deicing and flow feedback](../validation/pending/moisture.md) |
 
 Run `python tools/extension.py --audit` from the repository root to list both backends. Add `--require cuda` for a nonzero exit when GPU evidence is missing. The small checks use Linux, C++14 and Python 3.9 or newer.

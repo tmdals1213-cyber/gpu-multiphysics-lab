@@ -11,7 +11,19 @@
       "mass": 2.1402e-14
     }
   },
-  "cuda": null,
+  "cuda": {
+    "cases": 6,
+    "max_normalized": 2.6833431e-15,
+    "metrics": {
+      "dew_mg": 0.0,
+      "dry_mg": 0.0,
+      "dt": 0.0029562,
+      "ice_mg": 0.83138106,
+      "latent": 2.1385e-14,
+      "liquid_mg": 0.30668032,
+      "mass": 2.1402e-14
+    }
+  },
   "module": "moisture",
   "source_sha256": {
     "extensions/moisture.cuh": "f9601362b7c2261f2411bda8f14462ee0f5fce03941c70e818672e69b86df26c",

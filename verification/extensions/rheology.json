@@ -1,0 +1,25 @@
+{
+  "cpu": {
+    "cases": 96,
+    "metrics": {
+      "flow_rel": 8.248107e-08,
+      "normal_rel": 0.001208372,
+      "shear_rel": 0.0003743848
+    }
+  },
+  "cuda": {
+    "cases": 96,
+    "max_normalized": 3.582916101e-16,
+    "metrics": {
+      "flow_rel": 8.248107e-08,
+      "normal_rel": 0.001208372,
+      "shear_rel": 0.0003743848
+    }
+  },
+  "module": "rheology",
+  "source_sha256": {
+    "extensions/rheology.cuh": "7786083890ee31d3de92a1f6fb889edba3a4621b9658adf314e6e087473c4ac0",
+    "extensions/rheology_test.cu": "b5296f71948106cfd493ffc2427a802688d4067d03aadef17f3964a0772fffe1",
+    "src/batch.h": "3c2a2a75e98d23237989daf85b2d5b4042b841cea8f9dacd1c73c53ecd8fc9a4"
+  }
+}
