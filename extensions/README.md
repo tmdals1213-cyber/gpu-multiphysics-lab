@@ -4,6 +4,9 @@ The original nine checks in `src/` have a frozen numerical record. Each new exte
 
 | Module | Initial check | Follow-up |
 |---|---|---|
+| [euler](euler.cuh) | 1D compressible Euler shock tube | [Mesh error and experimental gas flows](../validation/pending/euler.md) |
+| [cell](cell.cuh) | Thevenin RC charge, relaxation and heat storage | [Cell measurements and capacity loss](../validation/pending/cell.md) |
+| [piston](piston.cuh) | Two-way acoustic tube and spring-mounted end mass | [Dynamic loads and geometry](../validation/pending/piston.md) |
 | [settling](settling.cuh) | Stokes relaxation, gravity and first wall contact | [Wall sticking and resuspension](../validation/pending/settling.md) |
 | [channel](channel.cuh) | Wall-damped mixing length and heated plane channel | [Compare with DNS and wall heat transfer](../validation/pending/channel.md) |
 | [rheology](rheology.cuh) | Fully developed pipe flow and homogeneous shear memory | [Gel and slurry measurements](../validation/pending/rheology.md) |

@@ -1,0 +1,17 @@
+{
+  "cpu": {
+    "cases": 48,
+    "metrics": {
+      "electric_J": 1.768767e-15,
+      "thermal_J": 3.096288e-10,
+      "voltage_V": 2.664535e-15
+    }
+  },
+  "cuda": null,
+  "module": "cell",
+  "source_sha256": {
+    "extensions/cell.cuh": "8827114d9cf46591a41ec53a1b2a03b8825bbad1cc00f0687afe6b3916f67265",
+    "extensions/cell_test.cu": "a31440581fa41cf931f0ae5c4d651a436c2b5517d81fc6f5f385dd266c403e4b",
+    "src/batch.h": "3c2a2a75e98d23237989daf85b2d5b4042b841cea8f9dacd1c73c53ecd8fc9a4"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "cpu": {
+    "cases": 5,
+    "metrics": {
+      "L1_100": 0.02483298,
+      "L1_200": 0.01691469,
+      "L1_400": 0.01109611,
+      "conserved": 1.1803e-15
+    }
+  },
+  "cuda": null,
+  "module": "euler",
+  "source_sha256": {
+    "extensions/euler.cuh": "2296eac0deeefa53ccd05db0166c52d7c144f9f6db37a145b94bc35c68632ff0",
+    "extensions/euler_test.cu": "4f45889788bcec488a4cf3ed3c4f10ab33d924b215a689abcd9533d08477688f",
+    "src/batch.h": "3c2a2a75e98d23237989daf85b2d5b4042b841cea8f9dacd1c73c53ecd8fc9a4"
+  }
+}
