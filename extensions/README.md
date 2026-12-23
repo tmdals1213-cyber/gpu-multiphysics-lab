@@ -4,6 +4,8 @@ The original nine checks in `src/` have a frozen numerical record. Each new exte
 
 | Module | Initial check | Follow-up |
 |---|---|---|
+| [cutmesh](cutmesh.cuh) | Static 2D cut cells with local quadtree refinement | [Nonplanar interfaces and transport](../validation/pending/cutmesh.md) |
+| [multigrid](multigrid.cuh) | Geometric V-cycle for a 2D Poisson field | [Large grids and discontinuous coefficients](../validation/pending/multigrid.md) |
 | [euler](euler.cuh) | 1D compressible Euler shock tube | [Mesh error and experimental gas flows](../validation/pending/euler.md) |
 | [cell](cell.cuh) | Thevenin RC charge, relaxation and heat storage | [Cell measurements and capacity loss](../validation/pending/cell.md) |
 | [piston](piston.cuh) | Two-way acoustic tube and spring-mounted end mass | [Dynamic loads and geometry](../validation/pending/piston.md) |

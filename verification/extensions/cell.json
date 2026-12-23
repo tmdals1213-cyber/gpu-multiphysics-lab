@@ -7,7 +7,15 @@
       "voltage_V": 2.664535e-15
     }
   },
-  "cuda": null,
+  "cuda": {
+    "cases": 48,
+    "max_normalized": 5.197886564e-11,
+    "metrics": {
+      "electric_J": 1.772237e-15,
+      "thermal_J": 3.297744e-10,
+      "voltage_V": 2.664535e-15
+    }
+  },
   "module": "cell",
   "source_sha256": {
     "extensions/cell.cuh": "8827114d9cf46591a41ec53a1b2a03b8825bbad1cc00f0687afe6b3916f67265",

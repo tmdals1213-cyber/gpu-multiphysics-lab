@@ -8,7 +8,16 @@
       "state32": 0.000137349
     }
   },
-  "cuda": null,
+  "cuda": {
+    "cases": 36,
+    "max_normalized": 1.762827868e-14,
+    "metrics": {
+      "energy": 2.01989e-05,
+      "load": 8.05211e-05,
+      "state16": 0.00054914,
+      "state32": 0.000137349
+    }
+  },
   "module": "piston",
   "source_sha256": {
     "extensions/piston.cuh": "0f6d3a00d812a22c0494da63232ce35aace6d4f026f61ff519990cf4a6b99ac1",

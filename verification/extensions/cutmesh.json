@@ -1,0 +1,29 @@
+{
+  "cpu": {
+    "cases": 48,
+    "metrics": {
+      "area": 2.22045e-16,
+      "flux": 1.33227e-15,
+      "length": 8.88178e-16,
+      "max_leaves": 154.0,
+      "moment": 3.33067e-16
+    }
+  },
+  "cuda": {
+    "cases": 48,
+    "max_normalized": 6.661338148e-16,
+    "metrics": {
+      "area": 3.33067e-16,
+      "flux": 1.33227e-15,
+      "length": 8.88178e-16,
+      "max_leaves": 154.0,
+      "moment": 3.33067e-16
+    }
+  },
+  "module": "cutmesh",
+  "source_sha256": {
+    "extensions/cutmesh.cuh": "06cef12a2dac3e708f7797e0385dbeaf1eb402df9e30e7e5ec667f0ba21eb9bc",
+    "extensions/cutmesh_test.cu": "e614a4b78202004866cf8829c33e74ebc0ccb5a664cd73be4ebd7fe000b8e815",
+    "src/batch.h": "3c2a2a75e98d23237989daf85b2d5b4042b841cea8f9dacd1c73c53ecd8fc9a4"
+  }
+}

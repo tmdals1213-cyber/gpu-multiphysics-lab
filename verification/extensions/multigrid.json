@@ -1,0 +1,27 @@
+{
+  "cpu": {
+    "cases": 3,
+    "metrics": {
+      "err16": 0.003218964,
+      "err32": 0.0008035777,
+      "err64": 0.0002008218,
+      "residual": 1.843022e-13
+    }
+  },
+  "cuda": {
+    "cases": 3,
+    "max_normalized": 0.0,
+    "metrics": {
+      "err16": 0.003218964,
+      "err32": 0.0008035777,
+      "err64": 0.0002008218,
+      "residual": 1.843022e-13
+    }
+  },
+  "module": "multigrid",
+  "source_sha256": {
+    "extensions/multigrid.cuh": "df303f122385a5048daaa8d78da29e4a3c1016220040bbbb939008be2107ee7e",
+    "extensions/multigrid_test.cu": "56cdda3e0d9f5a8719d819f83b67421ec40d0d758f4cf6ee7f263eba53f8449d",
+    "src/batch.h": "3c2a2a75e98d23237989daf85b2d5b4042b841cea8f9dacd1c73c53ecd8fc9a4"
+  }
+}
