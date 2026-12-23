@@ -1,0 +1,35 @@
+{
+  "cpu": {
+    "cases": 41,
+    "metrics": {
+      "actual_J": 137.0927,
+      "actual_Kdiff": 1.19096e-05,
+      "budget_J": 137.6124,
+      "holdout_J": 0.0002575135,
+      "holdout_K": 0.0001662934,
+      "loss": 1.372
+    }
+  },
+  "cuda": {
+    "cases": 41,
+    "max_normalized": 2.572302241e-14,
+    "metrics": {
+      "actual_J": 137.0927,
+      "actual_Kdiff": 1.19096e-05,
+      "budget_J": 137.6124,
+      "holdout_J": 0.0002575135,
+      "holdout_K": 0.0001662934,
+      "loss": 1.372
+    }
+  },
+  "module": "surrogate",
+  "source_sha256": {
+    "extensions/surrogate.cuh": "bfb857bb14b849e6b541bbdbcf1ccce3ddcede31b80b4967d4fad90149db925d",
+    "extensions/surrogate_test.cu": "e177ff6b7be5eb446402ac6d348f265940036690b4356c63ab7317123a6a99c4",
+    "src/batch.h": "3c2a2a75e98d23237989daf85b2d5b4042b841cea8f9dacd1c73c53ecd8fc9a4",
+    "src/controlled_bridge.cuh": "4f3b701930a5b7e9d3def54d3d494788afe6c285e2581e7cc44c67c101605546",
+    "src/fluid_loop.cuh": "6d4f44a08f0cf5492251e077df90864d7c1e9f7426281839c0a0ec999c119875",
+    "src/network.cuh": "e0eb09c720aede119e01ed2d838cb9a67c27b6132ae2324a4d262d8f6322b059",
+    "src/thermal.cuh": "bc997dcd16c051d6464fe4e22af1650c1059ef182cdbe290ed9fe7b5d34e3ec2"
+  }
+}

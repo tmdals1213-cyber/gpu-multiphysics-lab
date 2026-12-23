@@ -4,7 +4,7 @@ Small C++14 and CUDA models for cooling networks, phase change, thermal stress, 
 
 **[New prototypes and per-backend status](extensions/README.md)** · [CPU and CUDA records](verification/extensions). Run `python tools/extension.py --audit` to identify pending CUDA checks. These extensions are tracked separately from the nine core programs.
 
-**Evidence level — small numerical checks only.** All nine test executables ran on CPU and CUDA. No application-scale or experimental validation has been accepted for this release.
+**Evidence level — small numerical checks only.** The nine core and twelve extension programs ran on CPU and CUDA. The extensions cover 455 parameter cases in total, including solver grids and control cases. They used one GPU per run. Separate-device transfer, application-scale accuracy and comparison with experiments remain open. See the [scope table](verification/EXTENSIONS.md).
 
 [한국어 개발 순서](ROADMAP.md) · [Agent handoff](AGENTS.md) · [Numerical evidence](verification/README.md) · [Pending validation](validation/pending) · [References](NOTICE.md)
 

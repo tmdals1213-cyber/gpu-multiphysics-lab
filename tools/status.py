@@ -3,6 +3,7 @@ import argparse
 import json
 import subprocess
 import sys
+import extension
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
@@ -15,10 +16,11 @@ parser.add_argument("--case", choices=tuple(index))
 args = parser.parse_args()
 if subprocess.run([sys.executable,str(root/"check.py"),"--audit"]).returncode:
     sys.exit("Small evidence is stale. Re-run both backends before citing results.")
-if set(ev["cpu"]) != set(index):
+extra = {p.stem[:-5] for p in extension.BASE.glob("*_test.cu")}
+if set(ev["cpu"]) & extra or (set(ev["cpu"]) | extra) != set(index):
     sys.exit("Verification and validation inventories disagree")
 
-def accepted(item, kind, link):
+def accepted(item, kind, link, fingerprint):
     if link is None:
         return False
     path=(base/link).resolve()
@@ -27,7 +29,7 @@ def accepted(item, kind, link):
     data=json.loads(path.read_text(encoding="utf-8"))
     fields=("scope","reviewer","date","reference","observable","criterion","measured_error","limitations")
     return (data.get("case")==item and data.get("kind")==kind and
-            data.get("source_sha256")==ev["source_sha256"] and
+            data.get("source_sha256")==fingerprint and
             data.get("decision")=="accepted" and
             all(str(data.get(k,"")).strip() and data.get(k) is not None for k in fields))
 
@@ -37,9 +39,10 @@ for item, record in index.items():
         continue
     if not (base/record["plan"]).is_file():
         sys.exit("Missing plan for "+item)
-    state={"small":True}
+    proof=extension.read_record(item) if item in extra else ev
+    state={"small":bool(proof.get("cpu") and proof.get("cuda"))}
     for kind in ("scale","experiment"):
-        state[kind]=accepted(item,kind,record[kind])
+        state[kind]=state["small"] and accepted(item,kind,record[kind],proof["source_sha256"])
     print(item," ".join(k+"="+("recorded" if v else "pending") for k,v in state.items()))
     if args.require and not state[args.require]:
         missing.append(item)

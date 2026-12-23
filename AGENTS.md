@@ -12,7 +12,7 @@ Start with [the roadmap](ROADMAP.md), [the numerical evidence](verification/READ
 
 ## Interface boundaries
 
-For new prototypes under `extensions/`, follow the separate build and reporting commands in that folder. The nine core programs retain their own evidence. The extension runner fingerprints the named header, test and shared batch helper. Extend its dependency list before adding other includes.
+For new prototypes under `extensions/`, follow the separate build and reporting commands in that folder and register the plan in `validation/status.json`. The nine core programs retain their own evidence. The extension runner fingerprints the named header, test and shared batch helper. The cooling surrogate also fingerprints its four core dependencies. Extend the dependency list before adding other includes. The combined status command checks all modules.
 
 - The thermal, loop, network, bridge, vapor and elastic checks are independent fixtures. The elastic case reads four fixed temperature sets through `src/plate_bc.h`. To inspect a fresh fixture, run `python tools/plate_input.py build/cpu/control/trace.csv candidate.h`. Compare the four records with the existing input, allowing for last-digit differences across backends.
 - The DC model shares the dense linear solver with the network code. Current goes from node N−1 to ground. Temperature is absolute. The electrical graph does not resolve conductor geometry.

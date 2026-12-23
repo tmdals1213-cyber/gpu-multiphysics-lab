@@ -1,9 +1,12 @@
 # Independent prototypes
 
-The original nine checks in `src/` have a frozen numerical record. Each new extension carries its own source fingerprint and backend results in [verification/extensions](../verification/extensions). Inspect the exact scope in the linked plan. A successful CUDA build is not a completed device run.
+The original nine checks in `src/` have a frozen numerical record. Each new extension carries its own source fingerprint and backend results in [verification/extensions](../verification/extensions). Inspect the exact scope in the linked plan. A successful CUDA build is not a completed device run. Use `python tools/status.py` for all gates including scale studies.
 
 | Module | Initial check | Follow-up |
 |---|---|---|
+| [surrogate](surrogate.cuh) | Cooling response surface and independent held-out cases | [Held-out geometries and experiments](../validation/pending/surrogate.md) |
+| [partition](partition.cuh) | Domain decomposition with synchronized ghost values | [Separate allocation for two-device testing](../validation/pending/partition.md) |
+| [multirate](multirate.cuh) | Conservative multirate heat exchange | [Spatial interface and asynchronous coupling](../validation/pending/multirate.md) |
 | [cutmesh](cutmesh.cuh) | Static 2D cut cells with local quadtree refinement | [Nonplanar interfaces and transport](../validation/pending/cutmesh.md) |
 | [multigrid](multigrid.cuh) | Geometric V-cycle for a 2D Poisson field | [Large grids and discontinuous coefficients](../validation/pending/multigrid.md) |
 | [euler](euler.cuh) | 1D compressible Euler shock tube | [Mesh error and experimental gas flows](../validation/pending/euler.md) |

@@ -7,6 +7,8 @@ BASE=ROOT/"extensions"
 
 def inputs(name):
     paths=[ROOT/"src"/"batch.h", BASE/(name+".cuh"), BASE/(name+"_test.cu")]
+    if name=="surrogate":
+        paths.extend(ROOT/"src"/p for p in ("controlled_bridge.cuh","network.cuh","fluid_loop.cuh","thermal.cuh"))
     return {str(p.relative_to(ROOT).as_posix()):hashlib.sha256(p.read_bytes()).hexdigest()
             for p in paths}
 
@@ -56,7 +58,8 @@ def main():
         if result.exists():result.unlink()
         before=inputs(name)
         subprocess.run([compiler,*flags,str(BASE/(name+"_test.cu")),"-o",str(exe)],check=True,timeout=150)
-        p=subprocess.run([str(exe)],cwd=folder,check=True,capture_output=True,text=True,timeout=90)
+        p=subprocess.run([str(exe)],cwd=folder,capture_output=True,text=True,timeout=90)
+        check(p.returncode==0,p.stderr[-1000:] or p.stdout[-1000:] or "failed test")
         print(p.stdout,end="")
         m=re.search("^VERIFIED "+name+r" cases=(\d+)$",p.stdout,re.M)
         metrics=re.search(r"^METRICS (.*)$",p.stdout,re.M)

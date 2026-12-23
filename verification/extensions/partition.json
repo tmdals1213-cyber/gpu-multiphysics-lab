@@ -1,0 +1,25 @@
+{
+  "cpu": {
+    "cases": 12,
+    "metrics": {
+      "abs_K": 0.0,
+      "balance": 1.1606e-15,
+      "devices": 0.0
+    }
+  },
+  "cuda": {
+    "cases": 12,
+    "max_normalized": 6.2172489e-15,
+    "metrics": {
+      "abs_K": 0.0,
+      "balance": 1.1606e-15,
+      "devices": 1.0
+    }
+  },
+  "module": "partition",
+  "source_sha256": {
+    "extensions/partition.cuh": "a3b17a8189e9377bf026db1a8ba6ab8f21bfbd52214423cb85dd7952b252b6b5",
+    "extensions/partition_test.cu": "70230a589b4a3914bd09b1fb7b3fb08af6d24b2a1f6ef14a1dd3d16487aa3503",
+    "src/batch.h": "3c2a2a75e98d23237989daf85b2d5b4042b841cea8f9dacd1c73c53ecd8fc9a4"
+  }
+}

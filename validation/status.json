@@ -1,4 +1,16 @@
 {
+  "moisture": {"plan":"pending/moisture.md", "scale":null, "experiment":null},
+  "rheology": {"plan":"pending/rheology.md", "scale":null, "experiment":null},
+  "channel": {"plan":"pending/channel.md", "scale":null, "experiment":null},
+  "settling": {"plan":"pending/settling.md", "scale":null, "experiment":null},
+  "piston": {"plan":"pending/piston.md", "scale":null, "experiment":null},
+  "cell": {"plan":"pending/cell.md", "scale":null, "experiment":null},
+  "euler": {"plan":"pending/euler.md", "scale":null, "experiment":null},
+  "multigrid": {"plan":"pending/multigrid.md", "scale":null, "experiment":null},
+  "cutmesh": {"plan":"pending/cutmesh.md", "scale":null, "experiment":null},
+  "multirate": {"plan":"pending/multirate.md", "scale":null, "experiment":null},
+  "partition": {"plan":"pending/partition.md", "scale":null, "experiment":null},
+  "surrogate": {"plan":"pending/surrogate.md", "scale":null, "experiment":null},
   "thermal": {
     "plan": "pending/thermal.md",
     "scale": null,

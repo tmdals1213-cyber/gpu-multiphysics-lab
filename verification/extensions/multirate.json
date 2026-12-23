@@ -1,0 +1,25 @@
+{
+  "cpu": {
+    "cases": 48,
+    "metrics": {
+      "coarse_K": 0.0847458,
+      "energy": 5.59689e-16,
+      "fine_K": 0.0211178
+    }
+  },
+  "cuda": {
+    "cases": 48,
+    "max_normalized": 1.93509511e-16,
+    "metrics": {
+      "coarse_K": 0.0847458,
+      "energy": 5.59689e-16,
+      "fine_K": 0.0211178
+    }
+  },
+  "module": "multirate",
+  "source_sha256": {
+    "extensions/multirate.cuh": "ae47703df9eff4180122e04cdbe21511bb2b2f1a73dd8f4ca68cbc86e5082ffe",
+    "extensions/multirate_test.cu": "f8e41ee0698de635b31708154fdfbc99df04fb5f7bb311ca819d984c7dde3297",
+    "src/batch.h": "3c2a2a75e98d23237989daf85b2d5b4042b841cea8f9dacd1c73c53ecd8fc9a4"
+  }
+}
