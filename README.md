@@ -2,6 +2,8 @@
 
 Small C++14 and CUDA models for cooling networks, phase change, thermal stress, DC heating, moving heat sources and pressure transients.
 
+**[New prototypes and per-backend status](extensions/README.md)** · [CPU and CUDA records](verification/extensions). Run `python tools/extension.py --audit` to identify pending CUDA checks. These extensions are tracked separately from the nine core programs.
+
 **Evidence level — small numerical checks only.** All nine test executables ran on CPU and CUDA. No application-scale or experimental validation has been accepted for this release.
 
 [한국어 개발 순서](ROADMAP.md) · [Agent handoff](AGENTS.md) · [Numerical evidence](verification/README.md) · [Pending validation](validation/pending) · [References](NOTICE.md)

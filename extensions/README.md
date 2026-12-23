@@ -1,0 +1,16 @@
+# Independent prototypes
+
+The original nine checks in `src/` have a frozen numerical record. Each new extension carries its own source fingerprint and backend results in [verification/extensions](../verification/extensions). Inspect the exact scope in the linked plan. A successful CUDA build is not a completed device run.
+
+| Module | Initial check | Follow-up |
+|---|---|---|
+| [moisture](moisture.cuh) | 3D vapor transport with wall condensation or ice deposition | [Wall data, deicing and flow feedback](../validation/pending/moisture.md) |
+
+Run `python tools/extension.py --audit` from the repository root to list both backends. Add `--require cuda` for a nonzero exit when GPU evidence is missing. The small checks use Linux, C++14 and Python 3.9 or newer.
+
+```bash
+python tools/extension.py --case moisture
+python tools/extension.py --case moisture --cuda --arch sm_89
+```
+
+The second command requires a permitted GPU allocation. No device allocation or job submission is performed by this script. A backend writes a candidate under `build/extensions/<case>/<backend>/result.json`. Inspect the result and residuals, then merge only the matching CPU and CUDA records. Use JSON null for missing CUDA evidence. Never move raw output, private scheduler scripts or authentication into version control. Repeat the frozen core audit separately.
