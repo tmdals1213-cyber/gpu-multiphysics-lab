@@ -1,0 +1,47 @@
+{
+  "thermal": {
+    "plan": "pending/thermal.md",
+    "scale": null,
+    "experiment": null
+  },
+  "loop": {
+    "plan": "pending/thermal.md",
+    "scale": null,
+    "experiment": null
+  },
+  "network": {
+    "plan": "pending/thermal.md",
+    "scale": null,
+    "experiment": null
+  },
+  "control": {
+    "plan": "pending/thermal.md",
+    "scale": null,
+    "experiment": null
+  },
+  "vapor": {
+    "plan": "pending/thermal.md",
+    "scale": null,
+    "experiment": null
+  },
+  "elastic": {
+    "plan": "pending/thermal.md",
+    "scale": null,
+    "experiment": null
+  },
+  "electrothermal": {
+    "plan": "pending/electrothermal.md",
+    "scale": null,
+    "experiment": null
+  },
+  "laser": {
+    "plan": "pending/laser.md",
+    "scale": null,
+    "experiment": null
+  },
+  "surge": {
+    "plan": "pending/surge.md",
+    "scale": null,
+    "experiment": null
+  }
+}

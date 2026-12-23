@@ -1,0 +1,68 @@
+{
+  "cpu": {
+    "control": "CHECKED CPU lab=1 cases=64 points=600 error=0",
+    "elastic": "CHECKED CPU lab=3 cases=24 points=60 error=0",
+    "electrothermal": "VERIFIED electrothermal cases=64",
+    "laser": "VERIFIED laser cases=4",
+    "loop": "Half dt: peak1 0.00059176026 K, peak2 0.0033377122 K",
+    "network": "VERIFIED",
+    "surge": "VERIFIED surge cases=48",
+    "thermal": "halved dt: max node difference 0.0015510575 K",
+    "vapor": "CHECKED CPU lab=2 cases=32 points=180 error=0"
+  },
+  "cuda": {
+    "control": "CHECKED CUDA lab=1 cases=64 points=600 error=5.02508014742e-12",
+    "elastic": "CHECKED CUDA lab=3 cases=24 points=60 error=1.51436117954e-09",
+    "electrothermal": "VERIFIED electrothermal cases=64",
+    "laser": "VERIFIED laser cases=4",
+    "loop": "PASS CUDA 64 runs | 3200 samples | max T1 error 1.08002e-12 K | flow 3.27853e-12 L/min | balance 4.77354e-12",
+    "network": "VERIFIED",
+    "surge": "VERIFIED surge cases=48",
+    "thermal": "PASS GPU parity max_K=0 sweeps=514",
+    "vapor": "CHECKED CUDA lab=2 cases=32 points=180 error=9.76420911745e-10"
+  },
+  "notes": {
+    "electrothermal": [
+      "Transient analytic error K dt0.5=0.1521466 dt0.25=0.07627533",
+      "CUDA comparison max_normalized=1.65238357e-13",
+      "METRICS low_W=1.34750000 high_W=1.96000000 heat_W=6.1399e-13 kcl_A=6.8212e-13 power_W=4.4409e-15",
+      "VERIFIED electrothermal cases=64"
+    ],
+    "laser": [
+      "Cosine decay error K n16=0.004719561 n32=0.00118133",
+      "METRICS input_J=0.01914572662 peak_K=1500 at_off_mm3=0.0012102494 end_mm3=0 rel_energy=4.9782e-14 mirror=9.3747e-16 half=0.00236222 parity=4.30134e-15",
+      "VERIFIED laser cases=4"
+    ],
+    "surge": [
+      "CUDA comparison max_normalized=0",
+      "METRICS instant_Pa=1000000 slow_Pa=250000 midpoint_s=0.025 max_abs_Pa=3.49246e-10 energy=2.4425e-15",
+      "VERIFIED surge cases=48"
+    ]
+  },
+  "runner_sha256": "78eefb4319b8f4f15afe7a66ea3ceef2e2100a55ea2eb7c3473056b9b9e731fe",
+  "scope": "small_numerical_only",
+  "source_sha256": {
+    "batch.h": "3c2a2a75e98d23237989daf85b2d5b4042b841cea8f9dacd1c73c53ecd8fc9a4",
+    "control_check.h": "60738102239a431fb4dfcc62e8f269db5d53bb00443a8fa4e45044201fbd6871",
+    "controlled_bridge.cuh": "4f3b701930a5b7e9d3def54d3d494788afe6c285e2581e7cc44c67c101605546",
+    "elastic3.cuh": "ace6fc84eecbbcce51929309eb3e3a2fe463304355c4b6992087adf1af06cff7",
+    "elastic_check.h": "8ba2e0a54887875b1e97db5704797e20794f2e1ffaa78fdb7677b96ca50d503c",
+    "electrothermal.cuh": "4ed47ecbe64694ce138a9b6277bcdf9b7e66e392da28e975f0b59b30868de8f7",
+    "electrothermal_test.cu": "12a73d9a6975b97a226f18cddb8163c271268f1e0b806167774ce1e59aa867c5",
+    "fluid_loop.cuh": "6d4f44a08f0cf5492251e077df90864d7c1e9f7426281839c0a0ec999c119875",
+    "lab05.cu": "4534fc45377ac9abfc26926f2b72c545982b87b7bc2ee54c73a6babf97d2a6aa",
+    "laser.cuh": "9e4b8aa500fa1f32b0de1513c6f113d896ef37f826c573f83cd28434567293db",
+    "laser_test.cu": "cefdfc6ba6c252fe0ef579d4c321499ef767d7d2f8fe00b6ff1c3491f26791ba",
+    "network.cuh": "e0eb09c720aede119e01ed2d838cb9a67c27b6132ae2324a4d262d8f6322b059",
+    "network_test.cu": "892d8bb6bd04cfa764d5f58a38b99b07acdf4d7af013b262aa47710c5b831a0e",
+    "plant.cuh": "5c8b7cb8490451ef4c6c5452eba09c42afba2461ca46441f6751656aa112bdfa",
+    "plant_test.cu": "d7c61f3ebf71116e4711032d2aba705a674ae7b5c7152c6fa34adb189767d67e",
+    "plate_bc.h": "cdf80a3ed3764150c1f0c5e8d2f7d2a2ef3f222023355b9b165c324b7c989481",
+    "surge.cuh": "4b474acd6b2bf8f0ccae4da5331607059e14f83ee45bd6b3f2455168d6275998",
+    "surge_test.cu": "081197c17b69ff9b387d104c2b067724b22926a543ddef16c2c041877a738b33",
+    "thermal.cuh": "bc997dcd16c051d6464fe4e22af1650c1059ef182cdbe290ed9fe7b5d34e3ec2",
+    "vapor_check.h": "1d44e5be02039463f9650af8d1db3177df2d919b9830502b24e6ba61aa9178d8",
+    "vapor_duct.cuh": "43330388dc2a8af5ae02aaed521a186fe8837fd925d052e4e2dc7346f05d84bd",
+    "verify.cu": "e9711d60f193920e4f009fc240fd30089ac64b1c4e68897f621e2ed73c62532d"
+  }
+}
